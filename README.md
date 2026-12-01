@@ -208,3 +208,4 @@ https://doi.org/10.24432/C54S4K
 
 The processed dataset includes renamed feature columns
 and conversion to Pandas pickle files.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://har-intelligence.streamlit.app/)
