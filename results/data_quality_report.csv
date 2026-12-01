@@ -1,0 +1,25 @@
+﻿Metric,Value
+Sample Count,7352.0
+Feature Count,561.0
+Class Count,6.0
+Subject Count,21.0
+Non-Numeric Features,0.0
+Missing Values,0.0
+Missing Rows,0.0
+Missing Columns,0.0
+Duplicate Feature Rows,0.0
+Duplicate Records,0.0
+Duplicate Record Percentage,0.0
+Positive Infinity,0.0
+Negative Infinity,0.0
+Non-Finite Values,0.0
+Constant Features,0.0
+Identical Feature Columns,21.0
+Minimum Value,-1.0
+Maximum Value,1.0
+Out of Range Values,0.0
+Imbalance Ratio,1.4269776876267748
+IQR Outlier Cells,163682.0
+IQR Outlier Rows,6851.0
+IQR Outlier Percentage,3.9685564600753747
+High Correlation Pairs,2281.0

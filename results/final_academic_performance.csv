@@ -1,0 +1,2 @@
+﻿Model,Test_Samples,Test_Subjects,Features,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,MCC,Macro_ROC_AUC,Macro_Average_Precision,Correct_Predictions,Incorrect_Predictions,Prediction_Time_Seconds,Prediction_Time_Per_Sample_ms
+Optimized RBF SVM,2947,9,561,0.9619952494061758,0.9637448214585778,0.960577325243258,0.9615167967227315,0.9545758243785706,0.9947261064610289,0.9850604699401057,2835,112,1.4615393000422046,0.495941398046218

@@ -1,0 +1,5 @@
+﻿Model,Input_Features,Classifier_Features,File_Size_MB,File_Name
+RBF_SVM,561,561,5.477550506591797,optimized_RBF_SVM.joblib
+LinearSVM,561,561,0.05618762969970703,optimized_LinearSVM.joblib
+LogisticRegression,561,276,0.045632362365722656,optimized_LogisticRegression.joblib
+MLP,561,561,1.7728052139282227,optimized_MLP.joblib
